@@ -1,4 +1,4 @@
-# Integration
+Any page that has ElasticSearch enabled (or if the API is called manually) can follow the recommendations on this page to enable faceted search.
 
 ## Query Parameters
 Though this plugin does not provide the UI or HTML to present faceting to the user, you can build this yourself while using the query API we have provided.
@@ -30,6 +30,8 @@ One of the best features of faceting is it allows the user to know how many resu
         <?php echo $term->name; ?> (<?php echo $facets['term'][$term->slug] ?: 0; ?>)
     <?php endforeach; ?>
 
+***
+
 # Search Results
 To enable this functionality, go to Admin > ElasticSearch > Wordpress Integration and "Enable Search". With this feature on, the default wordpress search will be replaced with ElasticSearch.
 
@@ -42,6 +44,8 @@ It is recommended that you set the action to **/** (assuming your search URL is 
         <input type="checkbox" name="category[or][]" value="sub-category2-slug" />SubCategory 2
         <input type="submit" value="Filter" />
     </form>
+
+***
 
 # Category Listing
 To enable this functionality, go to Admin > ElasticSearch > Wordpress Integration and "Enable Category Faceting". With this feature on, ElasticSearch will then be responsible for paginating and category filtering.
