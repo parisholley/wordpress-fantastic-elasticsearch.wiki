@@ -4,10 +4,10 @@ All filters executed in the plugin start with "elasticsearch_", followed by the 
 
 # Available List
 * Config
-** elasticsearch_config_option ($value, $name)
-** elasticsearch_config_score ($value, $type, $name)
-** elasticsearch_config_ranges ($value, $field)
-** elasticsearch_config_fields ($value)
-** elasticsearch_config_facets ($value)
-** elasticsearch_config_types ($value)
-** elasticsearch_config_taxonomies ($value)
+    * elasticsearch_config_option($value, $name)
+    * elasticsearch_config_score($value, $type, $name)
+    * elasticsearch_config_ranges($value, $field)
+    * elasticsearch_config_fields($value)
+    * elasticsearch_config_facets($value)
+    * elasticsearch_config_types($value)
+    * elasticsearch_config_taxonomies($value)
