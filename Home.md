@@ -1,1 +1,1 @@
-Welcome to the wordpress-fantastic-elasticsearch wiki!
+* Extend plugin functionality through [Wordpress Filters](https://github.com/parisholley/wordpress-fantastic-elasticsearch/wiki/Wordpress-Filters)
