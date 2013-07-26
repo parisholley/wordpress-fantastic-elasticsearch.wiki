@@ -1,1 +1,3 @@
+* For implementing this plugin into your templates, view the [API Documentation](http://parisholley.github.io/wordpress-fantastic-elasticsearch/) 
 * Extend plugin functionality through [Wordpress Filters](https://github.com/parisholley/wordpress-fantastic-elasticsearch/wiki/Wordpress-Filters)
+* For help integrating faceting into your theme, take a look at [Faceting Documentation](https://github.com/parisholley/wordpress-fantastic-elasticsearch/wiki/Faceted-Search).
