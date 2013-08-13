@@ -16,10 +16,10 @@ ElasticSearch allows you to search for terms that **should** or **must** exist i
 `?category=category1&taxonomy[and][]=taxonomy1&taxonomy[and][]=taxonomy2`
 
 **Category must equal (category1) and contain either (taxonomy1 or taxonomy2)**
-`?category=category1&taxonomy[and][]=taxonomy1&taxonomy[and][]=taxonomy2`
+`?category=category1&taxonomy[or][]=taxonomy1&taxonomy[or][]=taxonomy2`
 
 **Category can equal (category1 or category2) and contain either (taxonomy1 or taxonomy2)**
-`?category=category1&taxonomy[and][]=taxonomy1&taxonomy[or][]=taxonomy2`
+`?category['or'][]=category1&category['or'][]=category2&taxonomy[or][]=taxonomy1&taxonomy[or][]=taxonomy2`
 
 ## Show Facet Count
 One of the best features of faceting is it allows the user to know how many results are available if they decide to filter based on that value. If the page you are on has ElasticSearch enabled, you can access that facet information like so:
