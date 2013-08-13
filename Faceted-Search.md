@@ -21,7 +21,7 @@ ElasticSearch allows you to search for terms that **should** or **must** exist i
 **Category can equal (category1 or category2) and contain either (taxonomy1 or taxonomy2)**
 `?category['or'][]=category1&category['or'][]=category2&taxonomy[or][]=taxonomy1&taxonomy[or][]=taxonomy2`
 
-## Example Implementation
+## URL Based Implementation
 One of the best features of faceting is it allows the user to know how many results are available if they decide to filter based on that value. If the page you are on has ElasticSearch enabled, you could create a widget that looks like this:
 
 		$facets = elasticsearch\Faceting::all();
