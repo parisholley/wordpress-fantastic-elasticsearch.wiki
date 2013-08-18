@@ -1,4 +1,4 @@
-Any page that has ElasticSearch enabled (or if the API is called manually) can follow the recommendations on this page to enable faceted search.
+Any page that has ElasticSearch enabled (or if the API is called manually) can follow the recommendations on this page to enable faceted search. A basic implementation based on this document is provided out the box as widgets in the plugin.
 
 ## Query Parameters
 Though this plugin does not provide the UI or HTML to present faceting to the user, you can build this yourself while using the query API we have provided.
