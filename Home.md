@@ -5,4 +5,4 @@
 
 # FAQ
 
-* [How do I implement sorting?(https://github.com/parisholley/wordpress-fantastic-elasticsearch/wiki/How-do-I-implement-sorting%3F)
+* How do I implement sorting?(https://github.com/parisholley/wordpress-fantastic-elasticsearch/wiki/How-do-I-implement-sorting%3F)
