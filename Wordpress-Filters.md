@@ -19,7 +19,7 @@ All filters executed in the plugin start with "elasticsearch_", followed by the 
     * **elasticsearch_indexer_build_document** ($document, $post) - Modify document array before it is sent to indexer
 * Searcher
     * **elasticsearch_searcher_query** (\Elastica\Query $query) - Modify elastica client query object before execution
-    * **elasticsearch_searcher_search** (\Elastica\Search $query) - Modify elastica client search object before execution
+    * **elasticsearch_searcher_search** (\Elastica\Search $search, \Elastica\Query $query) - Modify elastica client search object before execution
     * **elasticsearch_searcher_results** ($results, \Elastica\Response $response) - Modify the plugins results after execution
     * **elasticsearch_searcher_query_exclude_fields** ($excluded) - Add additional excluded fields from being added to search query
     * **elasticsearch_searcher_query_pre_facet_filter** ($args) - Modify query part of elastic search before facet information is added
